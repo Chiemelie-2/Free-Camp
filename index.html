@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+<!--   <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style -->
+</head>
+<body>
+  <div id="page">
+    <main>
+
+      <h2>Desserts</h2>
+
+      <div class="dessert_box">
+        <img src="./assets/images/image-waffle-desktop.jpg" alt="image-waffle-desktop" width="100">
+        <div class="add_cart">
+          <img src="./assets/images/icon-add-to-cart.svg" alt="icon-add-to-cart" width="100">
+          <p>Add to Cart</p>
+        </div>
+        <div class="dessert_text">
+          <p>Waffle</p>
+          <h3>Waffle with Berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_added">
+        <img src="./assets/images/image-creme-brulee-desktop.jpg" alt="image-creme-brulee-desktop" width="100">
+        <div class="added_cart">
+          <button class="icon">-</button>
+          <p>5</p>
+          <button class="icon">+</button>
+        </div>
+        <div class="dessert_text">
+          <p>Crème Brûlée</p>
+          <h3>Vanilla Bean Crème Brûlée</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_box">
+        <img src="./assets/images/image-macaron-desktop.jpg" alt="image-waffle-desktop" width="100">
+        <div class="add_cart">
+          <img src="./assets/images/icon-add-to-cart.svg" alt="icon-add-to-cart" width="100">
+          <p>Add to Cart</p>
+        </div>
+        <div class="dessert_text">
+          <p>Waffle</p>
+          <h3>Waffle with Berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_added">
+        <img src="./assets/images/image-tiramisu-desktop.jpg" alt="image-creme-brulee-desktop" width="100">
+        <div class="added_cart">
+          <button class="icon">-</button>
+          <p>1</p>
+          <button class="icon">+</button>
+        </div>
+        <div class="dessert_text">
+          <p>Crème Brûlée</p>
+          <h3>Vanilla Bean Crème Brûlée</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_box">
+        <img src="./assets/images/image-baklava-desktop.jpg" alt="image-waffle-desktop" width="100">
+        <div class="add_cart">
+          <img src="./assets/images/icon-add-to-cart.svg" alt="icon-add-to-cart" width="100">
+          <p>Add to Cart</p>
+        </div>
+        <div class="dessert_text">
+          <p>Waffle</p>
+          <h3>Waffle with Berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_box">
+        <img src="./assets/images/image-meringue-desktop.jpg" alt="image-waffle-desktop" width="100">
+        <div class="add_cart">
+          <img src="./assets/images/icon-add-to-cart.svg" alt="icon-add-to-cart" width="100">
+          <p>Add to Cart</p>
+        </div>
+        <div class="dessert_text">
+          <p>Waffle</p>
+          <h3>Waffle with Berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_box">
+        <img src="./assets/images/image-cake-desktop.jpg" alt="image-waffle-desktop" width="100">
+        <div class="add_cart">
+          <img src="./assets/images/icon-add-to-cart.svg" alt="icon-add-to-cart" width="100">
+          <p>Add to Cart</p>
+        </div>
+        <div class="dessert_text">
+          <p>Waffle</p>
+          <h3>Waffle with Berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+      <div class="dessert_box">
+        <img src="./assets/images/image-brownie-desktop.jpg" alt="image-waffle-desktop" width="100">
+        <div class="add_cart">
+          <img src="./assets/images/icon-add-to-cart.svg" alt="icon-add-to-cart" width="100">
+          <p>Add to Cart</p>
+        </div>
+        <div class="dessert_text">
+          <p>Waffle</p>
+          <h3>Waffle with Berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+
+       <div class="dessert_added">
+        <img src="./assets/images/image-panna-cotta-desktop.jpg" alt="image-creme-brulee-desktop" width="100">
+        <div class="added_cart">
+          <button class="icon">-</button>
+          <p>2</p>
+          <button class="icon">+</button>
+        </div>
+        <div class="dessert_text">
+          <p>Crème Brûlée</p>
+          <h3>Vanilla Bean Crème Brûlée</h3>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+    </main>
+    <aside>
+      <h2>Your Cart (7)</h2>
+      <div class="add_list">
+        <div class="cart_list">
+          <p class="list-name">Classic Tiramisu</p>
+          <div class="list">
+            <p class="nun">1x</p>
+            <p class="amt">@ 5.50</p>
+            <p class="total">5.50</p>
+          </div>
+        </div>
+        <div class="discard">
+          <img src="./assets/images/icon-remove-item.svg" alt="icon-remove-item" width="50">
+        </div>
+      </div>
+      <div class="add_list">
+        <div class="cart_list">
+          <p class="list-name">Classic Tiramisu</p>
+          <div class="list">
+            <p class="nun">4x</p>
+            <p class="amt">@ 7.00</p>
+            <p class="total">28.00</p>
+          </div>
+        </div>
+        <div class="discard">
+          <img src="./assets/images/icon-remove-item.svg" alt="icon-remove-item" width="50">
+        </div>
+      </div>
+      <div class="add_list">
+        <div class="cart_list">
+          <p class="list-name">Classic Tiramisu</p>
+          <div class="list">
+            <p class="nun">2x</p>
+            <p class="amt">@ 6.50</p>
+            <p class="total">13.00</p>
+          </div>
+        </div>
+        <div class="discard">
+          <img src="./assets/images/icon-remove-item.svg" alt="icon-remove-item" width="50">
+        </div>
+      </div>
+      <div class="order_total">
+        <p>Order Total</p>
+        <h3>$46.50</h3>
+      </div>
+      <div id="delivery">
+        <img src="./assets/images/icon-carbon-neutral.svg" alt="icon-carbon-neutral">
+        <p>This is a carbon-neural delivery</p>
+      </div>
+      <button type="submit">Comfirm Order</button>
+
+    </aside>
+  </div>
+
+ <!--  Desserts
+
+  Waffle with Berries
+  Waffle
+  6.50
+  Add to Cart
+
+  
+  
+  7.00
+  Add to Cart
+
+  Macaron Mix of Five
+  Macaron
+  8.00
+  Add to Cart
+
+  Classic Tiramisu
+  Tiramisu
+  5.50
+  Add to Cart
+
+  Pistachio Baklava
+  Baklava
+  4.00
+  Add to Cart
+
+  Lemon Meringue Pie
+  Pie
+  5.00
+  Add to Cart
+
+  Red Velvet Cake
+  Cake
+  4.50
+  Add to Cart
+
+  Salted Caramel Brownie
+  Brownie
+  4.50
+  Add to Cart
+
+  Vanilla Panna Cotta
+  Panna Cotta
+  6.50
+  Add to Cart
+
+  Your Cart ( Quantity)
+  Your added items will appear here --> 
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
